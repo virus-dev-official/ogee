@@ -11,6 +11,8 @@ on WhatsApp, X, LinkedIn, Slack, iMessage, Discord, Google and AI search.
 [![CI](https://github.com/virus-dev-official/ogee/actions/workflows/ci.yml/badge.svg)](https://github.com/virus-dev-official/ogee/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
+**[ogee.virusofficial.dev](https://ogee.virusofficial.dev)** <sub>(its link previews come from ogee, of course)</sub>
+
 <sub><i>ogee</i> (oh-jee): <b>OG</b> at the <b>edge</b>. Also the S-shaped curve on old arches.<br>
 On npm it is <code>@virusdev/ogee</code>; the command it installs is <code>ogee</code>.</sub>
 
